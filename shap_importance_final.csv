@@ -1,0 +1,14 @@
+feature,mean_abs_shap
+max_abs_acceleration,0.7037512
+mean_abs_acceleration,0.67174625
+mean_sog,0.614066
+mean_course_change,0.5215016
+mean_turning_rate,0.47448343
+std_sog,0.40932527
+vessel_type (all categories),0.37492898
+max_sog,0.296745
+std_course_change,0.28624567
+min_sog,0.18630931
+max_turning_rate,0.18079048
+max_course_change,0.16865511
+loitering_ratio,0.096393585
